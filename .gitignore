@@ -1,45 +1,20 @@
-# Built application files
-*.apk
-*.ap_
-*.aab
-*.dex
-
-# Generated files
-bin/
-gen/
-out/
-release/
-
-# Gradle
-.gradle/
-build/
-**/build/
-
-# Local configuration (SDK path — machine-specific)
-local.properties
-
-# Android Studio / IntelliJ
 *.iml
-.idea/
-.navigation/
-captures/
-output.json
-
-# NDK / CMake
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
 .externalNativeBuild/
 .cxx/
-obj/
+app/build/
+.env
+*.keystore
+*.jks
+
+# Local machine SDK path
+local.properties
 
 # OS junk
-.DS_Store
 Thumbs.db
-
-# Signing (never commit keys)
-*.jks
-*.keystore
-google-services.json
-
-# Kotlin / IDE caches
-*.class
-*.log
-.kotlin/
