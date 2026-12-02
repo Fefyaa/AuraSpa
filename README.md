@@ -9,9 +9,9 @@
 ![version](https://img.shields.io/badge/version-1.0-0F766E)
 
 **Автор:** Поляков Кирилл Вячеславович · курсовая РКИС · КИС «Спа-центр»  
-**[Демо-видео, ≈57 с](media/demo.mp4)** · **[Скриншоты](docs/screenshots)**
+**[Демо-видео, 0:57](media/demo.mp4)** · **[Скриншоты](docs/screenshots)**
 
-<a href="media/demo.mp4"><img src="docs/demo-preview.png" width="300" alt="Смотреть демо AuraSpa"></a>
+<a href="media/demo.mp4"><img src="docs/demo-preview.png" width="300" alt="Смотреть демо"></a>
 
 ## Что это
 
